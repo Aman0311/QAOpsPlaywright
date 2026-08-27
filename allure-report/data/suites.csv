@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23198","Four events","","2026-08-13","passed","2026-08-13","","ApiAssignment1.spec.js","",""
+"","30274","calendar","","2026-08-13","broken","2026-08-13","","UIBasicstest.spec.js","",""
+"","5661","Frames","","2026-08-13","passed","2026-08-13","","NavigationFrames.spec.js","",""
+"","1617","Visual","","2026-08-13","failed","2026-08-13","","Visualtest.spec.js","",""
+"","30423","tc12","","2026-08-13","broken","2026-08-13","","UIBasicstest.spec.js","",""
+"","21929","tc10","","2026-08-13","passed","2026-08-13","","UIBasicstest.spec.js","",""
