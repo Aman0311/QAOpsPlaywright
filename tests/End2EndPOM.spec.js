@@ -19,7 +19,7 @@ for (const data of dataSet) {
     const dashboard = new Dashboard(page);
     await dashboard.addDesiredProduct(data.product)
     await dashboard.goToCart();
-    //Cart
+    //Cart Page
     const cart = new Cart(page);
     const acOrId = await cart.getOrderId(data.product, orderId);
 
