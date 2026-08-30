@@ -23,7 +23,7 @@ for (const data of dataSet) {
     const cart = new Cart(page);
     const acOrId = await cart.getOrderId(data.product, orderId);
 
-    //Checkout
+    //Checkout Page(aman)
     const checkout = new Checkout(page);
     const req = await checkout.placeOrder(acOrId, l)
 
